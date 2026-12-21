@@ -1,0 +1,93 @@
+idx,uid,groupe,nb_findings,problems,mesh,cardiomegalie,epanchement_pleural,opacite_pulmonaire,atelectasie,pneumothorax,nodule_masse,emoussement_cul_de_sac,aucune_anomalie
+90,91,7findings,1,Pneumothorax;Shift,Pneumothorax/apex/right/moderate;Shift/mediastinum/mild,absent,absent,absent,absent,present,absent,absent,absent
+141,144,7findings,1,Lung;Airspace Disease;Pulmonary Atelectasis,Lung/hypoinflation;Airspace Disease/lung/base/bilateral/patchy/mild;Pulmonary Atelectasis,absent,absent,absent,present,absent,absent,absent,absent
+142,145,7findings,2,Costophrenic Angle;Pleural Effusion;Infiltrate,Costophrenic Angle/right/blunted;Pleural Effusion/right/large;Infiltrate/lung/lower lobe/left/patchy,absent,present,absent,absent,absent,absent,present,absent
+178,184,7findings,1,Nodule,Nodule/lung/apex/right,absent,absent,absent,absent,absent,present,absent,absent
+182,188,7findings,2,Pleural Effusion;Pulmonary Atelectasis;Airspace Disease,Pleural Effusion/left/moderate;Pulmonary Atelectasis/base/left;Airspace Disease/lung/base/left,absent,present,absent,present,absent,absent,absent,absent
+243,253,7findings,1,"Pneumothorax;Catheters, Indwelling","Pneumothorax/left/moderate;Catheters, Indwelling/left",absent,absent,absent,absent,present,absent,absent,absent
+359,372,7findings,2,"Airspace Disease;Costophrenic Angle;Catheters, Indwelling;Pleural Effusion","Airspace Disease/lung/left/retrocardiac;Costophrenic Angle/posterior/blunted;Catheters, Indwelling/right;Pleural Effusion/left/small",absent,present,absent,absent,absent,absent,present,absent
+398,412,7findings,2,Pulmonary Emphysema;Pulmonary Fibrosis;Thoracic Vertebrae;Opacity;Nodule;Deformity,Pulmonary Emphysema/bilateral;Pulmonary Fibrosis/lower lobe/bilateral;Thoracic Vertebrae/degenerative;Opacity/lung/lower lobe/right;Nodule/lung/lower lobe/right;Deformity/ribs/right/posterior,absent,absent,present,absent,absent,present,absent,absent
+447,462,7findings,1,"Cardiomegaly;Aorta, Thoracic","Cardiomegaly/mild;Aorta, Thoracic/tortuous/mild",present,absent,absent,absent,absent,absent,absent,absent
+450,465,7findings,4,Opacity;Opacity;Pneumothorax;Pleural Effusion;Pulmonary Atelectasis;Pulmonary Atelectasis,Opacity/lung/lower lobe/right/patchy;Opacity/lung/middle lobe/right/patchy;Pneumothorax/apex/right/small;Pleural Effusion/right/small;Pulmonary Atelectasis/lower lobe/right;Pulmonary Atelectasis/middle lobe/right,absent,present,present,present,present,absent,absent,absent
+453,468,7findings,2,"Nodule;Lung;Density;Costophrenic Angle;Fractures, Bone","Nodule/lung/apex/right;Lung/hyperdistention;Density/thorax/scattered;Costophrenic Angle/blunted/chronic;Fractures, Bone/ribs/right/posterior/healed",absent,absent,absent,absent,absent,present,present,absent
+814,840,7findings,2,"Pulmonary Atelectasis;Infiltrate;Catheters, Indwelling;Pneumothorax","Pulmonary Atelectasis/upper lobe/left;Infiltrate/lung/hilum/left;Catheters, Indwelling;Pneumothorax/upper lobe/left/small",absent,absent,absent,present,present,absent,absent,absent
+876,908,7findings,1,Calcinosis;Nodule;Surgical Instruments;Surgical Instruments,Calcinosis/lung/upper lobe/right;Nodule/lung/upper lobe/right;Surgical Instruments/mediastinum/left;Surgical Instruments/neck/right,absent,absent,absent,absent,absent,present,absent,absent
+891,923,7findings,1,"Aorta;Calcinosis;Tube, Inserted;Calcified Granuloma;Nodule;Osteophyte","Aorta/tortuous;Calcinosis/aorta;Tube, Inserted/trachea, carina;Calcified Granuloma/lung/scattered/multiple/small;Nodule/lung/scattered/multiple/small;Osteophyte/thoracic vertebrae/degenerative",absent,absent,absent,absent,absent,present,absent,absent
+901,934,7findings,2,Opacity;Pulmonary Edema;Costophrenic Angle;Heart Failure,Opacity/lung/bilateral/interstitial/diffuse;Pulmonary Edema/mild;Costophrenic Angle/sulcus/bilateral/blunted/mild;Heart Failure,absent,absent,present,absent,absent,absent,present,absent
+983,1016,7findings,3,Opacity;Thickening;Pulmonary Atelectasis;Airspace Disease;Opacity;Pulmonary Atelectasis;Pleural Effusion;Opacity;Cicatrix;Pleural Effusion,Opacity/pleura/right;Thickening/pleura/right;Pulmonary Atelectasis/base/right;Airspace Disease/lung/base/right;Opacity/lung/hilum/right/round;Pulmonary Atelectasis/hilum/right;Pleural Effusion/hilum/right;Opacity/lung/lower lobe/left;Cicatrix/lung/lower lobe/left;Pleural Effusion/right/focal,absent,present,present,present,absent,absent,absent,absent
+986,1019,7findings,1,Costophrenic Angle,Costophrenic Angle/right/blunted,absent,absent,absent,absent,absent,absent,present,absent
+988,1021,7findings,2,Pneumothorax;Pulmonary Atelectasis;Shift,Pneumothorax/right;Pulmonary Atelectasis/right;Shift/mediastinum,absent,absent,absent,present,present,absent,absent,absent
+1065,1100,7findings,3,Cardiomegaly;Infiltrate;Costophrenic Angle;Heart Failure;Pulmonary Edema;Pleural Effusion;Pulmonary Congestion,Cardiomegaly;Infiltrate/lung/base/bilateral/interstitial;Costophrenic Angle/bilateral/blunted;Heart Failure;Pulmonary Edema/base/interstitial;Pleural Effusion/bilateral;Pulmonary Congestion,present,present,absent,absent,absent,absent,present,absent
+1067,1102,7findings,2,Cardiomegaly;Pulmonary Congestion;Pulmonary Edema;Pleural Effusion;Airspace Disease,Cardiomegaly;Pulmonary Congestion;Pulmonary Edema/interstitial/mild;Pleural Effusion/bilateral;Airspace Disease/lung/base/bilateral,present,present,absent,absent,absent,absent,absent,absent
+1175,1217,7findings,1,Lung;Costophrenic Angle,Lung/hypoinflation;Costophrenic Angle/blunted,absent,absent,absent,absent,absent,absent,present,absent
+1187,1230,7findings,3,Cardiomegaly;Pleural Effusion;Infiltrate;Hydropneumothorax,Cardiomegaly/mild;Pleural Effusion/right;Infiltrate/lung/lower lobe/right;Hydropneumothorax/right,present,present,absent,absent,present,absent,absent,absent
+1202,1245,7findings,1,Cardiomegaly;Aorta,Cardiomegaly;Aorta/tortuous,present,absent,absent,absent,absent,absent,absent,absent
+1244,1289,7findings,2,Costophrenic Angle;Pleural Effusion,Costophrenic Angle/bilateral/blunted;Pleural Effusion/bilateral/large,absent,present,absent,absent,absent,absent,present,absent
+1278,1326,7findings,2,"Catheters, Indwelling;Opacity;Diaphragm;Pneumothorax;Thoracic Vertebrae;Opacity;Opacity","Catheters, Indwelling/right;Opacity/lung/hilum/right;Diaphragm/right/elevated;Pneumothorax/apex/right;Thoracic Vertebrae/degenerative;Opacity/lung/base/right/streaky/multiple;Opacity/lung/middle lobe/right",absent,absent,present,absent,present,absent,absent,absent
+1284,1332,7findings,2,Aorta;Calcinosis;Opacity;Opacity;Pulmonary Atelectasis;Cicatrix,Aorta/tortuous;Calcinosis/aorta;Opacity/lung/base/left;Opacity/lung/lingula;Pulmonary Atelectasis;Cicatrix/lung,absent,absent,present,present,absent,absent,absent,absent
+1291,1339,7findings,1,Pneumothorax,Pneumothorax/right/small,absent,absent,absent,absent,present,absent,absent,absent
+1388,1436,7findings,2,Calcinosis;Lung;Diaphragm;Opacity;Density;Nodule;Emphysema;Spine,Calcinosis/aorta;Lung/hyperdistention;Diaphragm/flattened;Opacity/lung/apex/right;Density/lung/base/right/round;Nodule/lung/base/right;Emphysema;Spine/degenerative/mild,absent,absent,present,absent,absent,present,absent,absent
+1613,1668,7findings,2,Nodule;Opacity;Granulomatous Disease;Foreign Bodies,Nodule/lung/lower lobe/right/anterior;Opacity/round/multiple;Granulomatous Disease/chronic;Foreign Bodies/breast/right,absent,absent,present,absent,absent,present,absent,absent
+1636,1691,7findings,1,"Lung;Airspace Disease;Pneumothorax;Fractures, Bone","Lung/hypoinflation;Airspace Disease/lung/base/left/streaky;Pneumothorax/left;Fractures, Bone/ribs/left",absent,absent,absent,absent,present,absent,absent,absent
+1648,1704,7findings,4,"Costophrenic Angle;Pleural Effusion;Opacity;Pulmonary Atelectasis;Catheters, Indwelling;Pulmonary Atelectasis;Airspace Disease","Costophrenic Angle/left/blunted;Pleural Effusion/left/large;Opacity/lung/base/left;Pulmonary Atelectasis/base/right/mild;Catheters, Indwelling/bilateral;Pulmonary Atelectasis/left;Airspace Disease/lung/left",absent,present,present,present,absent,absent,present,absent
+1711,1769,7findings,3,Consolidation;Pulmonary Atelectasis;Infiltrate;Costophrenic Angle;Airspace Disease;Pleural Effusion,Consolidation/lung/lower lobe/left;Pulmonary Atelectasis/lower lobe/left;Infiltrate/lung/lower lobe/right/interstitial/patchy;Costophrenic Angle/bilateral/blunted;Airspace Disease/lung/base/bilateral;Pleural Effusion/bilateral,absent,present,absent,present,absent,absent,present,absent
+1812,1874,7findings,3,"Pneumothorax;Subcutaneous Emphysema;Subcutaneous Emphysema;Fractures, Bone;Airspace Disease;Hernia, Hiatal;Catheters, Indwelling;Pulmonary Atelectasis;Opacity","Pneumothorax/apex/right/small;Subcutaneous Emphysema/thorax/right/severe;Subcutaneous Emphysema/neck/severe;Fractures, Bone/ribs/right/anterior/multiple;Airspace Disease/lung/base/right/streaky/mild;Hernia, Hiatal/small;Catheters, Indwelling/thoracic vertebrae;Pulmonary Atelectasis/base/right;Opacity/lung/base/right",absent,absent,present,present,present,absent,absent,absent
+1872,1936,7findings,1,"Catheters, Indwelling;Scoliosis;Scoliosis;Cardiomegaly","Catheters, Indwelling/left;Scoliosis/thoracic vertebrae;Scoliosis/lumbar vertebrae;Cardiomegaly",present,absent,absent,absent,absent,absent,absent,absent
+1957,2027,7findings,1,Nodule,Nodule/lung/lingula,absent,absent,absent,absent,absent,present,absent,absent
+2057,2135,7findings,3,Costophrenic Angle;Pleural Effusion;Cardiomegaly,Costophrenic Angle/posterior/blunted/mild;Pleural Effusion/small;Cardiomegaly/moderate,present,present,absent,absent,absent,absent,present,absent
+2104,2183,7findings,2,Cardiomegaly;Opacity;Opacity;Pulmonary Edema,Cardiomegaly/moderate;Opacity/lung/base/bilateral;Opacity/lung/hilum/interstitial;Pulmonary Edema/interstitial/mild,present,absent,present,absent,absent,absent,absent,absent
+2138,2218,7findings,3,Opacity;Diaphragm;Cardiac Shadow;Pulmonary Atelectasis;Cicatrix;Cardiomegaly;Abdomen,Opacity/lung/base/left;Diaphragm/left/elevated;Cardiac Shadow/enlarged;Pulmonary Atelectasis/base/left;Cicatrix/lung/base/left;Cardiomegaly;Abdomen/enlarged/severe,present,absent,present,present,absent,absent,absent,absent
+2195,2275,7findings,1,Nodule;Calcinosis;Spine,Nodule/lung/middle lobe/right;Calcinosis/lung/middle lobe/right;Spine/degenerative,absent,absent,absent,absent,absent,present,absent,absent
+2245,2327,7findings,1,Pleural Effusion;Deformity,Pleural Effusion/right/large;Deformity/thoracic vertebrae,absent,present,absent,absent,absent,absent,absent,absent
+2332,2416,7findings,1,Cardiomegaly,Cardiomegaly/mild,present,absent,absent,absent,absent,absent,absent,absent
+2363,2448,7findings,2,Pneumothorax;Pleural Effusion,Pneumothorax/right;Pleural Effusion/right,absent,present,absent,absent,present,absent,absent,absent
+2369,2455,7findings,1,Mass,Mass/lung/upper lobe/right/anterior,absent,absent,absent,absent,absent,present,absent,absent
+2379,2465,7findings,1,Cardiomegaly,Cardiomegaly/mild,present,absent,absent,absent,absent,absent,absent,absent
+2396,2482,7findings,2,Pneumothorax;Pulmonary Atelectasis,Pneumothorax/apex/right;Pulmonary Atelectasis/base/left/mild,absent,absent,absent,present,present,absent,absent,absent
+2502,2593,7findings,1,Cardiomegaly;Lung,Cardiomegaly/mild;Lung/bilateral/interstitial/prominent,present,absent,absent,absent,absent,absent,absent,absent
+2514,2608,7findings,2,Consolidation;Costophrenic Angle;Airspace Disease;Pleural Effusion,Consolidation/lung/lower lobe/bilateral;Costophrenic Angle/lower lobe/bilateral/blunted;Airspace Disease/lung/base/bilateral;Pleural Effusion/bilateral,absent,present,absent,absent,absent,absent,present,absent
+2549,2644,7findings,2,Cardiomegaly;Kyphosis;Density;Calcinosis;Nodule,Cardiomegaly/mild;Kyphosis/thoracic vertebrae;Density/heart/small;Calcinosis/lung/hilum/lymph nodes/right;Nodule/lung/lingula,present,absent,absent,absent,absent,present,absent,absent
+2604,2702,7findings,3,Cardiomegaly;Lung;Costophrenic Angle;Pleural Effusion,Cardiomegaly;Lung/hypoinflation;Costophrenic Angle/right/blunted/mild;Pleural Effusion/right,present,present,absent,absent,absent,absent,present,absent
+2608,2708,7findings,1,Calcinosis;Calcinosis;Nodule;Ribs;Granulomatous Disease,Calcinosis/mediastinum/lymph nodes;Calcinosis/lung/lower lobe/right;Nodule/lung/lower lobe/right;Ribs/bilateral/degenerative;Granulomatous Disease,absent,absent,absent,absent,absent,present,absent,absent
+2755,2864,7findings,2,Opacity;Lucency;Costophrenic Angle,Opacity/lung/base/right/irregular;Lucency/lung/base/right/irregular;Costophrenic Angle/right/blunted/mild,absent,absent,present,absent,absent,absent,present,absent
+2854,2974,7findings,2,Aorta;Costophrenic Angle;Osteophyte;Cicatrix;Pleural Effusion,Aorta/tortuous;Costophrenic Angle/sulcus/left/posterior/blunted;Osteophyte/thoracic vertebrae/anterior/multiple;Cicatrix/lung/base/left/small;Pleural Effusion/base/left/small,absent,present,absent,absent,absent,absent,present,absent
+3153,3281,7findings,1,Nodule;Granuloma,Nodule/lung/upper lobe/right;Granuloma/lung/upper lobe/right,absent,absent,absent,absent,absent,present,absent,absent
+3237,3369,7findings,3,Pneumothorax;Shift;Opacity;Pulmonary Atelectasis,Pneumothorax/right/large;Shift/mediastinum/left;Opacity/lung/lower lobe/right/severe;Pulmonary Atelectasis/lower lobe/right/severe,absent,absent,present,present,present,absent,absent,absent
+3261,3393,7findings,1,Nodule;Aorta,Nodule/lung/lingula;Aorta/tortuous/mild,absent,absent,absent,absent,absent,present,absent,absent
+3298,3432,7findings,2,Cardiomegaly;Lung;Opacity;Opacity,Cardiomegaly;Lung/hilum/prominent;Opacity/lung/interstitial;Opacity/lung/hilum/prominent,present,absent,present,absent,absent,absent,absent,absent
+3510,3651,7findings,1,Costophrenic Angle;Cicatrix,Costophrenic Angle/bilateral/blunted;Cicatrix/costophrenic angle,absent,absent,absent,absent,absent,absent,present,absent
+3514,3655,7findings,1,Nodule;Osteophyte,Nodule/lung/upper lobe/right;Osteophyte/spine,absent,absent,absent,absent,absent,present,absent,absent
+3553,3694,7findings,1,Pneumothorax,Pneumothorax/apex/left/small,absent,absent,absent,absent,present,absent,absent,absent
+3744,3891,7findings,3,Airspace Disease;Pleural Effusion;Pneumothorax;Pulmonary Atelectasis;Medical Device,Airspace Disease/lung/base/left;Pleural Effusion/base/left/small;Pneumothorax/right/small;Pulmonary Atelectasis/base/right;Medical Device/right,absent,present,absent,present,present,absent,absent,absent
+3758,3905,7findings,1,Cardiomegaly,Cardiomegaly,present,absent,absent,absent,absent,absent,absent,absent
+3835,3983,7findings,2,Opacity;Pulmonary Atelectasis,Opacity/lung/base/left;Pulmonary Atelectasis/base/right,absent,absent,present,present,absent,absent,absent,absent
+586,604,hors_liste,0,"Catheters, Indwelling","Catheters, Indwelling/right",absent,absent,absent,absent,absent,absent,absent,absent
+887,919,hors_liste,0,Calcified Granuloma,Calcified Granuloma/lung/upper lobe/right,absent,absent,absent,absent,absent,absent,absent,absent
+1027,1060,hors_liste,0,Spondylosis;Scoliosis,Spondylosis/thoracic vertebrae;Scoliosis/right/mild,absent,absent,absent,absent,absent,absent,absent,absent
+1084,1119,hors_liste,0,Lung;Markings;Granulomatous Disease;Deformity,Lung/hypoinflation;Markings/bronchovascular;Granulomatous Disease;Deformity/lumbar vertebrae/severe,absent,absent,absent,absent,absent,absent,absent,absent
+1254,1301,hors_liste,0,Calcinosis,Calcinosis/mediastinum,absent,absent,absent,absent,absent,absent,absent,absent
+1632,1687,hors_liste,0,"Tube, Inserted","Tube, Inserted",absent,absent,absent,absent,absent,absent,absent,absent
+2093,2171,hors_liste,0,Calcified Granuloma,Calcified Granuloma/lung/upper lobe/right/small,absent,absent,absent,absent,absent,absent,absent,absent
+2192,2272,hors_liste,0,Calcified Granuloma,Calcified Granuloma/multiple,absent,absent,absent,absent,absent,absent,absent,absent
+2335,2419,hors_liste,0,Atherosclerosis,"Atherosclerosis/aorta, thoracic",absent,absent,absent,absent,absent,absent,absent,absent
+2341,2425,hors_liste,0,Lung,Lung/hypoinflation,absent,absent,absent,absent,absent,absent,absent,absent
+2523,2617,hors_liste,0,Lung;Kyphosis,Lung/hyperdistention;Kyphosis/severe,absent,absent,absent,absent,absent,absent,absent,absent
+2998,3124,hors_liste,0,Pulmonary Artery,Pulmonary Artery/enlarged/severe,absent,absent,absent,absent,absent,absent,absent,absent
+3433,3573,hors_liste,0,"Aorta, Thoracic;Calcinosis;Thoracic Vertebrae;Scoliosis;Scoliosis","Aorta, Thoracic/tortuous/mild;Calcinosis/aorta, thoracic/mild;Thoracic Vertebrae/degenerative/mild;Scoliosis/lumbar vertebrae/left/mild;Scoliosis/thoracic vertebrae/left/mild",absent,absent,absent,absent,absent,absent,absent,absent
+3494,3635,hors_liste,0,Spine,Spine/degenerative,absent,absent,absent,absent,absent,absent,absent,absent
+3696,3841,hors_liste,0,Thoracic Vertebrae,Thoracic Vertebrae/degenerative/mild,absent,absent,absent,absent,absent,absent,absent,absent
+258,269,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+271,282,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+516,532,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+719,740,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+932,965,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+977,1010,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+1171,1212,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+1219,1264,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+1233,1278,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+1606,1661,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+1775,1834,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+2367,2453,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+2476,2567,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+2689,2792,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
+2938,3063,normal,0,normal,normal,absent,absent,absent,absent,absent,absent,absent,present
