@@ -1,0 +1,7 @@
+# Dataset Open-i : téléchargé à l'exécution, ne pas versionner ni redistribuer
+data/
+*.parquet
+
+# Fichiers temporaires
+.ipynb_checkpoints/
+__pycache__/
